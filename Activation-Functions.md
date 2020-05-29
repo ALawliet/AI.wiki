@@ -17,6 +17,13 @@ https://en.wikipedia.org/wiki/Activation_function
   - a smoother line than a step function
   - `f(z) = 1 / 1 + e^(-z)`
   - between 0 and 1
+  - non-exclusive classes (e.g. photos can have multiple tags)
+- softmax function
+  - mutually exclusive classes
+  - calculate probabilities of each target class over all possible target classes
+  - range will be 0-1 and the sum of all the probabilities will be equal to one
+  - the model returns the probabilities of each class and the target class chosen will have the highest probability
+  - [Red: 0.1, Green: 0.6, Blue: 0.3]
 - hyperbolic tangent 
   - `tanh(z) = sinhx / coshx`
   - between -1 and 1
