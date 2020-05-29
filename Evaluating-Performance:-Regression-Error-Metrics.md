@@ -1,0 +1,10 @@
+- Mean Absolute Error (MAE)
+  - `1/n sum(i->n) = 1|yi - y^i|`
+  - won't punish large errors
+- Mean Squared Error (MSE)
+  - `1/n sum(i->n) = 1|yi - y^i|^2`
+  - punishes large errors
+  - also squares the units themselves
+- Root Mean Square Error (RMSE)
+  - `sqrt(1/n sum(i->n) = 1|yi - y^i|^2)`
+  - most popular (has same units as y)
