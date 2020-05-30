@@ -77,7 +77,7 @@ test_predictions = pd.Series(test_predictions.reshape(300,))
 
 pred_df = pd.DataFrame(y_test, columns=['Test True Y'])
 
-pred_df = pd.concat([pred_df, test_predictions],axis=1)
+pred_df = pd.concat([pred_df, test_predictions], axis=1)
 
 pred_df
 
