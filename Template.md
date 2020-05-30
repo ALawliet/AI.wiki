@@ -96,8 +96,6 @@ mean_squared_error(pred_df['Test True Y'], pred_df['Model Predictions'])**0.5
 
 4. Predict
 ```python
-
-
 new_gem=[[998,1000]]
 
 new_gem = scaler.transform(new_gem)
