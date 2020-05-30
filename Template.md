@@ -104,8 +104,6 @@ new_gem = scaler.transform(new_gem)
 
 model.predict(new_gem)
 
-
-
 ```
 ```python
 from tensorflow.keras.models import load_model
@@ -115,9 +113,4 @@ model.save('my_gem_model.h5')
 later_model = load_model('my_gem_model.h5')
 
 later_model.predict(new_gem)
-
-
-
-
-
 ```
