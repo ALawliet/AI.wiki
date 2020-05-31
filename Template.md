@@ -112,3 +112,13 @@ later_model = load_model('my_gem_model.h5')
 
 later_model.predict(new_gem)
 ```
+
+***
+
+```python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+```
