@@ -1,5 +1,10 @@
-algo: CNN, RNN (CTC loss), LSTM
+Tesseract
 
-tools: tesseract, opencv
+EasyOCR
+- algo: CNN + LSTM + CTC loss
+- pretrain: CRAFT
 
-data: MNIST
+OpenCV - for image manip
+
+data:
+- MNIST
