@@ -1,0 +1,26 @@
+https://www.youtube.com/watch?v=YLQvVpCXpbU&t=489s
+
+https://www.youtube.com/watch?v=Zi9DR4hRQrE
+
+list of dictionaries
+
+```
+[
+text: 'some text for Alex'
+entities: [
+(14, 17, 'Name')
+]
+]
+```
+
+add training data to DocBin type to create a .spacy
+
+need to create a config file
+- English
+- ner
+- CPU or GPU (transformer)
+- optimize for efficiency/accuracy
+
+```
+pythom -m spacy train config.cfg --output ./ --paths.train ./train.spacy --paths.dev ./train.spacy (since we have no validation yet)
+```
