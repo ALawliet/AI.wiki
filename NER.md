@@ -1,3 +1,5 @@
+https://tecoholic.github.io/ner-annotator/
+
 https://www.youtube.com/watch?v=YLQvVpCXpbU&t=489s
 
 https://www.youtube.com/watch?v=Zi9DR4hRQrE
