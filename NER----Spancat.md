@@ -36,3 +36,5 @@ spans
 https://support.prodi.gy/t/ner-trained-model-analysis/6598/3 (score per entity)
 
 https://www.youtube.com/watch?v=4V0JDdohxAk&list=PLBmcuObd5An559HbDr_alBnwVsGq-7uTF&index=3
+
+https://www.youtube.com/watch?v=4V0JDdohxAk&list=PLBmcuObd5An559HbDr_alBnwVsGq-7uTF&index=3
