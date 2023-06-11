@@ -31,3 +31,6 @@ spans
 ```
 ('text', [(1, 32, 'span1')]) => DocBin
 ```
+
+# evaluation
+https://support.prodi.gy/t/ner-trained-model-analysis/6598/3 (score per entity)
