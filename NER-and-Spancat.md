@@ -32,6 +32,11 @@ spans
 ('text', [(1, 32, 'span1')]) => DocBin
 ```
 
+# Spancat
+https://explosion.ai/blog/spancat
+
+https://medium.com/data-analytics-at-nesta/a-deep-dive-into-spacys-span-categorisation-model-992024d047c2
+
 # Train
 https://www.youtube.com/watch?v=TKoPva69_6E&t=1s
 
