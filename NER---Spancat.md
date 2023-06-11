@@ -26,3 +26,8 @@ need to create a config file
 ```
 pythom -m spacy train config.cfg --output ./ --paths.train ./train.spacy --paths.dev ./train.spacy (since we have no validation yet)
 ```
+
+spans
+```
+('text', [(1, 32, 'span1')]) => DocBin
+```
