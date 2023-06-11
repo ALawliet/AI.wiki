@@ -32,7 +32,10 @@ spans
 ('text', [(1, 32, 'span1')]) => DocBin
 ```
 
-# evaluation
+# Train
+https://www.youtube.com/watch?v=TKoPva69_6E&t=1s
+
+# Evaluation
 https://support.prodi.gy/t/ner-trained-model-analysis/6598/3 (score per entity)
 
 https://www.youtube.com/watch?v=4V0JDdohxAk&list=PLBmcuObd5An559HbDr_alBnwVsGq-7uTF&index=3
