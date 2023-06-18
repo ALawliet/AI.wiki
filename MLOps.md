@@ -3,6 +3,4 @@
 - track metrics in data -> model versions
 - detect model drift 
 
-```
 Note that [spacy project](https://spacy.io/api/cli#project) doesn’t compile any dependency graphs based on the dependencies and outputs, and won’t re-run previous steps automatically. For instance, if you only run the command train that depends on data created by preprocess and those files are missing, spaCy will show an error – it won’t just re-run preprocess. If you’re looking for more advanced data management, check out the [Data Version Control (DVC) integration](https://spacy.io/usage/projects#dvc). If you’re planning on integrating your spaCy project with DVC, you can also use outputs_no_cache instead of outputs to define outputs that won’t be cached or tracked.
-```
