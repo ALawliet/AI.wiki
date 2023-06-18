@@ -16,3 +16,5 @@ https://thenewstack.io/refresh-your-stale-machine-learning-models-with-dvc/
 https://thenewstack.io/refresh-your-stale-machine-learning-models-with-dvc/
 
 https://kapernikov.com/how-to-use-dvc-to-experiment-with-data-and-annotated-datasets/
+
+https://explosion.ai/blog/spacy-v3-project-config-systems
