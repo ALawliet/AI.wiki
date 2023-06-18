@@ -1,0 +1,4 @@
+- track versions in data
+- when a new version of data is added, retrain the model and output a new one
+- track metrics in data -> model versions
+- detect model drift 
