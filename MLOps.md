@@ -1,7 +1,10 @@
 - start with a spaCy project to simplify scripts
   - preprocess
+    - converts .csv to .spacy files
   - train
+    - runs the epochs
   - evaluate
+    - runs the eval command 
 - if we need more control to track data and model versions, adopt DVC with a data registry
   - store the data remotely
   - run the same pipeline as above 
