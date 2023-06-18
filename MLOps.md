@@ -3,7 +3,10 @@
   - train
   - evaluate
 2. if we need more control to track data and model versions, adopt DVC with a data registry
+  - store the data remotely
+  - run the same pipeline as above 
 3. if we need to track the performance based on different data and model versions, try running DVC experiments
+  - try to tie the new model version metrics to the data versions used to train it 
 4. if we need more control over experiments and detecting data/model drift, adopt evidently.ai or neptune
 
 - track versions in data as new data is added (DVC)
