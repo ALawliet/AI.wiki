@@ -1,8 +1,8 @@
-1. start with a spaCy project to simplify scripts
+- start with a spaCy project to simplify scripts
   - preprocess
   - train
   - evaluate
-2. if we need more control to track data and model versions, adopt DVC with a data registry
+- if we need more control to track data and model versions, adopt DVC with a data registry
   - store the data remotely
   - run the same pipeline as above 
 3. if we need to track the performance based on different data and model versions, try running DVC experiments
