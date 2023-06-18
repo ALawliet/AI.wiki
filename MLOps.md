@@ -9,6 +9,9 @@
   - try to tie the new model version metrics to the data versions used to train it 
 - if we need more control over experiments and detecting data/model drift, adopt evidently.ai or neptune
 
+
+___
+
 - track versions in data as new data is added (DVC)
 - when a new version of data is added, retrain the model and output a new one (DVC)
 - track metrics in data -> model versions (DVC)
